@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TasteBite Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+<header class="navbar">
+  <div class="container nav-container">
+    <h1 class="logo">Taste<span>Bite</span></h1>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+      </ul>
+
+      <!-- Cart always visible -->
+      <a href="#cart" class="cart-icon">🛒 <span id="cart-count">0</span></a>
+
+      <!-- Hamburger for mobile -->
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </nav>
+  </div>
+</header>
+
+
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h1>Welcome to <span>TasteBite</span></h1>
+      <p>Where every bite is a taste of happiness</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu reveal">
+    <div class="container">
+      <h2>Our Menu</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800" alt="Burger">
+          <h3>Classic Burger</h3>
+          <p>$8.99</p>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+          <img src="food3.avif" alt="Pizza">
+          <h3>Italian Pizza</h3>
+          <p>$12.50</p>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=800" alt="Pasta">
+          <h3>Creamy Pasta</h3>
+          <p>$10.00</p>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800" alt="Salad">
+          <h3>Fresh Salad</h3>
+          <p>$6.50</p>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800" alt="Steak">
+          <h3>Grilled Steak</h3>
+          <p>$15.00</p>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800" alt="Soup">
+          <h3>Hot Soup</h3>
+          <p>$5.00</p>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about reveal">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>About TasteBite</h2>
+        <p>Founded with passion, TasteBite is more than just a restaurant—it's a place where flavors meet creativity. Our chefs craft dishes with love, ensuring every bite is unforgettable.</p>
+      </div>
+      <div class="about-image">
+        <img src="restaurant.jpg" alt="Restaurant Interior">
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section id="reservation" class="reservation reveal">
+    <div class="container">
+      <h2>Book a Table</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="date" required>
+        <input type="time" required>
+        <button type="submit">Reserve Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 TasteBite Restaurant | All Rights Reserved</p>
+  </footer>
+
+  <!-- Cart Sidebar -->
+<div id="cart-modal" class="cart-sidebar">
+  <div class="cart-sidebar-content">
+    <span class="close-btn" id="close-cart">&times;</span>
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p class="cart-total">Total: $<span id="cart-total">0.00</span></p>
+    <button id="checkout-btn">Checkout</button>
+  </div>
+</div>
+
+
+</body>
+</html>
